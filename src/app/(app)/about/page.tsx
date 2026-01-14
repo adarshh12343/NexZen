@@ -1,10 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import Image from 'next/image';
 
 export default function AboutPage() {
-  const founderImage = PlaceHolderImages.find(img => img.id === 'founder-portrait');
-  
   return (
     <div className="container mx-auto max-w-3xl space-y-8">
       <div className="text-center">
@@ -16,19 +12,7 @@ export default function AboutPage() {
         <CardHeader>
           <CardTitle className="font-headline">The Founder</CardTitle>
         </CardHeader>
-        <CardContent className="flex flex-col items-center gap-6 md:flex-row">
-          {founderImage && (
-             <div className="flex-shrink-0">
-               <Image
-                 src={founderImage.imageUrl}
-                 alt="Adarsh Kumar Jha, Founder of NexZen"
-                 width={150}
-                 height={150}
-                 data-ai-hint={founderImage.imageHint}
-                 className="rounded-full border-4 border-primary/20"
-               />
-             </div>
-          )}
+        <CardContent>
           <div>
             <h3 className="text-xl font-semibold">Adarsh Kumar Jha</h3>
             <p className="mt-2 text-muted-foreground">
