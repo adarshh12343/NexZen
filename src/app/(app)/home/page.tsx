@@ -12,12 +12,6 @@ const features = [
     icon: MessageSquare,
     image: PlaceHolderImages.find(img => img.id === 'feature-chat'),
   },
-  {
-    title: 'Token System',
-    description: 'Fair and transparent usage with our token-based system. Your key to unlocking AI capabilities.',
-    icon: Zap,
-    image: PlaceHolderImages.find(img => img.id === 'feature-tokens'),
-  },
 ];
 
 export default function HomePage() {
@@ -37,9 +31,9 @@ export default function HomePage() {
 
       <section>
         <h2 className="mb-8 text-center font-headline text-3xl font-bold">Features</h2>
-        <div className="grid gap-8 md:grid-cols-1 lg:grid-cols-2">
+        <div className="grid gap-8 md:grid-cols-1">
           {features.map(feature => (
-            <Card key={feature.title} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+            <Card key={feature.title} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-xl md:max-w-md mx-auto">
               {feature.image && (
                 <div className="aspect-video w-full overflow-hidden">
                   <Image

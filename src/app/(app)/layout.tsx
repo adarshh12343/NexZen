@@ -73,7 +73,7 @@ function UserMenu() {
               </Avatar>
               <div className="flex flex-col">
                 <span className="text-sm font-medium">{user.email}</span>
-                <span className="text-xs text-muted-foreground">1000 Tokens</span>
+                <span className="text-xs text-muted-foreground">Free Plan</span>
               </div>
             </div>
             <ChevronDown className="h-4 w-4 text-muted-foreground" />
