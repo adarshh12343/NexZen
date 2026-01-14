@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { useAuth } from '@/hooks/use-auth';
 import { cn } from '@/lib/utils';
-import { Bot, Send, User as UserIcon } from 'lucide-react';
+import { Bot, ArrowUp, User as UserIcon } from 'lucide-react';
 import { aiChatAssistant } from '@/ai/flows/ai-chat-assistant';
 import { useToast } from '@/hooks/use-toast';
 import { Skeleton } from '@/components/ui/skeleton';
@@ -138,9 +138,10 @@ export default function ChatPage() {
             placeholder="Type your message..."
             autoComplete="off"
             disabled={isLoading}
+            className="rounded-full"
           />
           <Button type="submit" size="icon" disabled={isLoading || !input.trim()}>
-            <Send className="h-4 w-4" />
+            <ArrowUp className="h-4 w-4" />
           </Button>
         </form>
       </div>
