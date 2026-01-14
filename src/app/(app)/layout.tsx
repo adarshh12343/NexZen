@@ -25,7 +25,6 @@ import { useEffect } from 'react';
 import {
   Home,
   MessageSquare,
-  Image,
   Info,
   LifeBuoy,
   FileText,
@@ -47,7 +46,6 @@ import { Button } from '@/components/ui/button';
 const navItems = [
   { href: '/home', icon: Home, label: 'Home' },
   { href: '/chat', icon: MessageSquare, label: 'Chat' },
-  { href: '/image-generation', icon: Image, label: 'Image Generation' },
   { href: '/about', icon: Info, label: 'About NexZen' },
   { href: '/customer-care', icon: LifeBuoy, label: 'Customer Care' },
   { href: '/privacy-policy', icon: FileText, label: 'Privacy Policy' },

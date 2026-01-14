@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { MessageSquare, Image as ImageIcon, Zap } from 'lucide-react';
+import { MessageSquare, Zap } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -11,12 +11,6 @@ const features = [
     description: 'Engage in intelligent conversations with our advanced AI. Get instant answers, generate ideas, and more.',
     icon: MessageSquare,
     image: PlaceHolderImages.find(img => img.id === 'feature-chat'),
-  },
-  {
-    title: 'Image Generation',
-    description: 'Bring your ideas to life. Describe an image, and our AI will generate a unique visual for you.',
-    icon: ImageIcon,
-    image: PlaceHolderImages.find(img => img.id === 'feature-image-gen'),
   },
   {
     title: 'Token System',
@@ -43,7 +37,7 @@ export default function HomePage() {
 
       <section>
         <h2 className="mb-8 text-center font-headline text-3xl font-bold">Features</h2>
-        <div className="grid gap-8 md:grid-cols-1 lg:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-1 lg:grid-cols-2">
           {features.map(feature => (
             <Card key={feature.title} className="flex flex-col overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               {feature.image && (
