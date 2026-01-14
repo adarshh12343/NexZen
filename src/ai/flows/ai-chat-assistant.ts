@@ -10,7 +10,7 @@
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
-import {googleSearch} from '@genkit-ai/google-genai';
+import {googleSearch} from '@genkit-ai/google-genai/tools';
 
 const AIChatAssistantInputSchema = z.object({
   query: z.string().describe('The user query to be answered by the AI chat assistant.'),
